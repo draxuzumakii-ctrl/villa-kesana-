@@ -1,0 +1,2447 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#F5EFE3" />
+  <title>ViLLa KANSANA — Private Luxury Tropical Escape in North Bali</title>
+  <meta name="description" content="ViLLa KANSANA Singaraja — Your private luxury tropical escape in Sawan, Buleleng, North Bali. Private swimming pool, free Wi-Fi, fully equipped kitchen, garden & relaxing area in North Bali." />
+  <meta name="keywords" content="ViLLa KANSANA, Villa Singaraja, Villa Sawan Buleleng, North Bali Villa, Private Pool Villa Bali, Kerobokan Villa" />
+  <meta property="og:title" content="ViLLa KANSANA — Your Private Escape in North Bali" />
+  <meta property="og:description" content="A peaceful retreat surrounded by tropical nature, designed for comfort, privacy, and unforgettable moments in Sawan, Buleleng." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="img/pool.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.460.0/dist/umd/lucide.min.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LodgingBusiness",
+    "name": "ViLLa KANSANA",
+    "description": "Private luxury tropical villa retreat in Sawan, Buleleng, North Bali.",
+    "telephone": "+628125434308",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Jl. Pantai Kerobokan, Desa Kerobokan, Kec. Sawan",
+      "addressLocality": "Kabupaten Buleleng",
+      "addressRegion": "Bali",
+      "postalCode": "81119",
+      "addressCountry": "ID"
+    },
+    "amenityFeature": [
+      {"@type": "LocationFeatureSpecification", "name": "Private Swimming Pool", "value": true},
+      {"@type": "LocationFeatureSpecification", "name": "Free Wi-Fi", "value": true},
+      {"@type": "LocationFeatureSpecification", "name": "Private Parking", "value": true},
+      {"@type": "LocationFeatureSpecification", "name": "Fully Equipped Kitchen", "value": true},
+      {"@type": "LocationFeatureSpecification", "name": "Garden & Relaxing Area", "value": true},
+      {"@type": "LocationFeatureSpecification", "name": "Security", "value": true}
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #F5EFE3;
+      --deep-green: #EADFCB;
+      --olive: #354A36;
+      --ivory: #2F3A2A;
+      --gold: #8F6F3A;
+      --gold-light: #755726;
+      --glass-bg: rgba(74, 62, 38, 0.075);
+      --glass-bg-strong: rgba(250, 245, 234, 0.68);
+      --glass-border: rgba(74, 62, 38, 0.18);
+      --glass-highlight: rgba(74, 62, 38, 0.26);
+      --wa-green: #16A34A;
+      --wa-bright: #25D366;
+      --shadow-soft: 0 18px 50px rgba(90, 70, 35, 0.16);
+      --font-serif: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+      --safe-left: env(safe-area-inset-left, 0px);
+      --safe-right: env(safe-area-inset-right, 0px);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg);
+      color: var(--ivory);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: clip;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--ivory);
+      min-height: 100dvh;
+      overflow-x: clip;
+      position: relative;
+      line-height: 1.5;
+    }
+
+    /* Subtle Botanical Ambient Backdrop */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: -2;
+      background:
+        radial-gradient(circle at 15% 8%, rgba(53, 74, 54, 0.45) 0%, transparent 45%),
+        radial-gradient(circle at 88% 35%, rgba(198, 168, 117, 0.12) 0%, transparent 40%),
+        radial-gradient(circle at 20% 78%, rgba(250, 245, 234, 0.9) 0%, transparent 55%),
+        linear-gradient(180deg, #F5EFE3 0%, #EFE6D4 45%, #F5EFE3 100%);
+    }
+
+    /* Subtle Tropical Leaf Pattern Overlay */
+    .botanical-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      opacity: 0.09;
+      
+      background-size: cover;
+      background-position: center;
+      filter: blur(18px) saturate(120%);
+      mix-blend-mode: screen;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select {
+      font-family: inherit;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    /* Scrollbar styling */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 4px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F5EFE3;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(198, 168, 117, 0.35);
+      border-radius: 99px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin-inline: auto;
+      padding-inline: clamp(16px, 4.5vw, 36px);
+      padding-left: max(clamp(16px, 4.5vw, 36px), var(--safe-left));
+      padding-right: max(clamp(16px, 4.5vw, 36px), var(--safe-right));
+    }
+
+    /* Typography Helpers */
+    .eyebrow-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      opacity: 0.9;
+    }
+    .eyebrow-line {
+      display: inline-block;
+      width: 32px;
+      height: 1px;
+      background: linear-gradient(90deg, var(--gold), rgba(198, 168, 117, 0.15));
+    }
+    .gold-italic {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 500;
+      color: var(--gold-light);
+    }
+
+    /* Glassmorphism Base */
+    .glass-panel {
+      background: linear-gradient(135deg, rgba(74, 62, 38, 0.11) 0%, rgba(250, 245, 234, 0.55) 100%);
+      backdrop-filter: blur(18px) saturate(140%);
+      -webkit-backdrop-filter: blur(18px) saturate(140%);
+      border: 1px solid var(--glass-border);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), var(--shadow-soft);
+    }
+
+    /* ================= NAVBAR ================= */
+    .navbar-wrap {
+      position: fixed;
+      top: calc(12px + var(--safe-top));
+      left: 0;
+      right: 0;
+      z-index: 100;
+      padding-inline: clamp(14px, 4vw, 32px);
+      pointer-events: none;
+      transition: top 0.35s ease;
+    }
+
+    .navbar {
+      pointer-events: auto;
+      max-width: 1120px;
+      margin-inline: auto;
+      height: 60px;
+      padding: 0 14px 0 18px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: linear-gradient(135deg, rgba(250, 245, 234, 0.72) 0%, rgba(250, 245, 234, 0.78) 100%);
+      backdrop-filter: blur(20px) saturate(160%);
+      -webkit-backdrop-filter: blur(20px) saturate(160%);
+      border: 1px solid rgba(74, 62, 38, 0.2);
+      box-shadow: 0 12px 32px rgba(90, 70, 35, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      cursor: pointer;
+    }
+
+    .brand-lotus {
+      width: 32px;
+      height: 32px;
+      color: var(--gold);
+      flex-shrink: 0;
+      transition: transform 0.4s ease;
+    }
+    .brand:hover .brand-lotus {
+      transform: scale(1.08) rotate(-3deg);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.02;
+    }
+    .brand-text .villa {
+      font-family: var(--font-serif);
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      color: var(--ivory);
+    }
+    .brand-text .kansana {
+      font-family: var(--font-serif);
+      font-size: 0.98rem;
+      font-weight: 600;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--ivory);
+    }
+
+    .desktop-nav-links {
+      display: none;
+      align-items: center;
+      gap: 28px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: rgba(74, 62, 38, 0.82);
+    }
+    .desktop-nav-links a {
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.25s ease;
+    }
+    .desktop-nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 1px;
+      background: var(--gold);
+      transition: width 0.3s ease;
+    }
+    .desktop-nav-links a:hover {
+      color: var(--gold-light);
+    }
+    .desktop-nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .menu-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid rgba(74, 62, 38, 0.24);
+      background: rgba(74, 62, 38, 0.08);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .menu-btn:hover, .menu-btn:active {
+      background: rgba(74, 62, 38, 0.16);
+      border-color: var(--gold);
+      transform: scale(0.96);
+    }
+    .menu-btn svg {
+      width: 20px;
+      height: 20px;
+      color: var(--ivory);
+    }
+
+    /* Fullscreen Mobile Glass Menu Overlay */
+    .mobile-menu {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(250, 245, 234, 0.86);
+      backdrop-filter: blur(26px) saturate(160%);
+      -webkit-backdrop-filter: blur(26px) saturate(160%);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: calc(18px + var(--safe-top)) max(20px, var(--safe-left)) calc(28px + var(--safe-bottom)) max(20px, var(--safe-right));
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-12px) scale(0.985);
+      transition: opacity 0.38s cubic-bezier(0.22, 1, 0.36, 1), transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.38s;
+    }
+    .mobile-menu.open {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0) scale(1);
+    }
+
+    .mobile-menu-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 18px;
+      border-bottom: 1px solid rgba(74, 62, 38, 0.12);
+    }
+
+    .mobile-menu-links {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-block: auto;
+      padding-block: 24px;
+    }
+    .mobile-menu-links a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 18px;
+      border-radius: 16px;
+      background: rgba(74, 62, 38, 0.055);
+      border: 1px solid rgba(74, 62, 38, 0.12);
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      color: var(--ivory);
+      transition: all 0.28s ease;
+      transform: translateY(14px);
+      opacity: 0;
+    }
+    .mobile-menu.open .mobile-menu-links a {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    .mobile-menu.open .mobile-menu-links a:nth-child(1) { transition-delay: 0.06s; }
+    .mobile-menu.open .mobile-menu-links a:nth-child(2) { transition-delay: 0.11s; }
+    .mobile-menu.open .mobile-menu-links a:nth-child(3) { transition-delay: 0.16s; }
+    .mobile-menu.open .mobile-menu-links a:nth-child(4) { transition-delay: 0.21s; }
+    .mobile-menu.open .mobile-menu-links a:nth-child(5) { transition-delay: 0.26s; }
+
+    .mobile-menu-links a:active,
+    .mobile-menu-links a:hover {
+      background: rgba(198, 168, 117, 0.16);
+      border-color: var(--gold);
+      color: var(--gold-light);
+      padding-left: 22px;
+    }
+    .mobile-menu-links a span.num {
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      letter-spacing: 0.15em;
+      color: var(--gold);
+      opacity: 0.85;
+    }
+
+    .mobile-menu-footer {
+      border-top: 1px solid rgba(74, 62, 38, 0.12);
+      padding-top: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: rgba(74, 62, 38, 0.75);
+    }
+
+    /* ================= HERO SECTION ================= */
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding-top: calc(90px + var(--safe-top));
+      padding-bottom: 26px;
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    .hero-bg-wrap {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      width: 100%;
+      height: 112%;
+      object-fit: cover;
+      object-position: center 42%;
+      transform: translateY(0) scale(1.03);
+      will-change: transform;
+      filter: saturate(1.08) contrast(1.04);
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        linear-gradient(180deg, rgba(250, 245, 234, 0.42) 0%, rgba(250, 245, 234, 0.16) 34%, rgba(250, 245, 234, 0.72) 68%, #F5EFE3 98%),
+        linear-gradient(90deg, rgba(250, 245, 234, 0.68) 0%, rgba(250, 245, 234, 0.15) 58%, rgba(250, 245, 234, 0.25) 100%);
+    }
+
+    .hero-content {
+      width: 100%;
+      max-width: 1120px;
+      margin-inline: auto;
+      padding-inline: max(clamp(18px, 4.8vw, 36px), var(--safe-left));
+      padding-right: max(clamp(18px, 4.8vw, 36px), var(--safe-right));
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--ivory);
+      margin-bottom: 14px;
+      text-shadow: 0 2px 12px rgba(90, 70, 35, 0.16);
+    }
+    .hero-eyebrow::after {
+      content: "";
+      width: 40px;
+      height: 1px;
+      background: linear-gradient(90deg, var(--gold), transparent);
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-weight: 500;
+      font-size: clamp(2.35rem, 8.4vw, 4.65rem);
+      line-height: 1.07;
+      letter-spacing: -0.015em;
+      color: var(--ivory);
+      max-width: 12ch;
+      margin-bottom: 16px;
+      text-shadow: 0 6px 26px rgba(90, 70, 35, 0.16);
+    }
+    .hero-title .line {
+      display: block;
+    }
+    .hero-title .north-bali {
+      display: block;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 500;
+      color: var(--gold-light);
+      font-size: clamp(2.6rem, 9.2vw, 5.1rem);
+      margin-top: 2px;
+    }
+
+    .hero-desc {
+      font-size: clamp(0.9rem, 2.3vw, 1.02rem);
+      color: rgba(74, 62, 38, 0.88);
+      max-width: 42ch;
+      margin-bottom: 24px;
+      font-weight: 400;
+      line-height: 1.58;
+      text-shadow: 0 2px 14px rgba(90, 70, 35, 0.16);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 26px;
+    }
+
+    .btn-glass-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 48px;
+      padding: 12px 24px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(74, 62, 38, 0.26) 0%, rgba(74, 62, 38, 0.1) 100%);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(74, 62, 38, 0.36);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 10px 26px rgba(90, 70, 35, 0.16);
+      color: var(--ivory);
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      cursor: pointer;
+      transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .btn-glass-primary:hover,
+    .btn-glass-primary:active {
+      transform: translateY(-2px) scale(0.985);
+      background: linear-gradient(135deg, rgba(198, 168, 117, 0.36) 0%, rgba(74, 62, 38, 0.16) 100%);
+      border-color: var(--gold-light);
+      box-shadow: 0 12px 28px rgba(90, 70, 35, 0.16), 0 0 18px rgba(198, 168, 117, 0.25);
+    }
+    .btn-glass-primary svg {
+      width: 17px;
+      height: 17px;
+      transition: transform 0.25s ease;
+    }
+    .btn-glass-primary:hover svg {
+      transform: translateX(3px);
+    }
+
+    .btn-watch-tour {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: transparent;
+      border: none;
+      color: var(--ivory);
+      font-size: 0.88rem;
+      font-weight: 500;
+      cursor: pointer;
+      padding: 8px 6px;
+      transition: color 0.25s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .btn-watch-tour .play-circle {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid rgba(74, 62, 38, 0.42);
+      background: rgba(74, 62, 38, 0.08);
+      backdrop-filter: blur(8px);
+      display: grid;
+      place-items: center;
+      transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+    }
+    .btn-watch-tour:hover .play-circle {
+      transform: scale(1.08);
+      border-color: var(--gold);
+      background: rgba(198, 168, 117, 0.25);
+    }
+    .btn-watch-tour svg {
+      width: 15px;
+      height: 15px;
+      fill: var(--ivory);
+      margin-left: 1px;
+    }
+
+    /* Hero Amenities Strip */
+    .amenities-strip {
+      border-radius: 22px;
+      padding: 14px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      background: linear-gradient(135deg, rgba(74, 62, 38, 0.11) 0%, rgba(250, 245, 234, 0.62) 100%);
+      backdrop-filter: blur(20px) saturate(150%);
+      -webkit-backdrop-filter: blur(20px) saturate(150%);
+      border: 1px solid rgba(74, 62, 38, 0.2);
+      box-shadow: 0 14px 36px rgba(90, 70, 35, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+    }
+    .amenities-strip::-webkit-scrollbar {
+      display: none;
+    }
+
+    .amenity-chip {
+      flex: 1 0 auto;
+      min-width: 92px;
+      scroll-snap-align: start;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 7px;
+      padding: 6px 8px;
+      position: relative;
+      color: var(--ivory);
+    }
+    .amenity-chip:not(:last-child)::after {
+      content: "";
+      position: absolute;
+      right: -4px;
+      top: 18%;
+      height: 64%;
+      width: 1px;
+      background: rgba(74, 62, 38, 0.14);
+    }
+    .amenity-chip svg {
+      width: 21px;
+      height: 21px;
+      color: var(--gold-light);
+      stroke-width: 1.75;
+    }
+    .amenity-chip span {
+      font-size: 0.82rem;
+      font-weight: 500;
+      line-height: 1.25;
+      color: rgba(74, 62, 38, 0.92);
+    }
+
+    /* Scroll Down Indicator */
+    .scroll-down-wrap {
+      display: flex;
+      justify-content: center;
+      margin-top: -18px;
+      position: relative;
+      z-index: 10;
+    }
+    .scroll-down-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(250, 245, 234, 0.85);
+      border: 1px solid rgba(74, 62, 38, 0.24);
+      backdrop-filter: blur(12px);
+      display: grid;
+      place-items: center;
+      color: var(--ivory);
+      cursor: pointer;
+      box-shadow: 0 8px 20px rgba(90, 70, 35, 0.16);
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+    .scroll-down-btn:hover {
+      transform: translateY(3px);
+      border-color: var(--gold);
+      color: var(--gold-light);
+    }
+    .scroll-down-btn svg {
+      width: 17px;
+      height: 17px;
+    }
+
+    /* ================= OUR VILLAS SECTION ================= */
+    .section {
+      padding-block: clamp(44px, 8vw, 84px);
+      position: relative;
+    }
+
+    .villas-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 26px;
+      align-items: center;
+    }
+
+    .villas-copy .eyebrow-row {
+      margin-bottom: 12px;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-weight: 500;
+      font-size: clamp(1.85rem, 5.2vw, 2.85rem);
+      line-height: 1.14;
+      color: var(--ivory);
+      margin-bottom: 12px;
+    }
+
+    .section-desc {
+      font-size: 0.9rem;
+      color: rgba(74, 62, 38, 0.78);
+      line-height: 1.6;
+      margin-bottom: 20px;
+      max-width: 40ch;
+      font-weight: 400;
+    }
+
+    .btn-outline-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 10px 20px;
+      border-radius: 999px;
+      background: rgba(74, 62, 38, 0.06);
+      border: 1px solid rgba(74, 62, 38, 0.28);
+      color: var(--ivory);
+      font-size: 0.82rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      min-height: 44px;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .btn-outline-pill:hover,
+    .btn-outline-pill:active {
+      background: rgba(198, 168, 117, 0.2);
+      border-color: var(--gold);
+      color: var(--gold-light);
+      transform: translateY(-1px);
+    }
+    .btn-outline-pill svg {
+      width: 15px;
+      height: 15px;
+    }
+
+    /* Villa Gallery Card */
+    .villa-gallery-wrap {
+      position: relative;
+    }
+
+    .villa-card-frame {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background: var(--deep-green);
+      border: 1.5px solid rgba(74, 62, 38, 0.28);
+      box-shadow: 0 22px 48px rgba(90, 70, 35, 0.16), 0 0 0 1px rgba(198, 168, 117, 0.15);
+      transform: rotate(1.2deg);
+      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .villa-card-frame:hover {
+      transform: rotate(0deg) scale(1.012);
+    }
+
+    .villa-slides {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+
+    .villa-slide {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transform: scale(1.04);
+      transition: opacity 0.65s ease, transform 0.85s ease;
+      pointer-events: none;
+    }
+    .villa-slide.active {
+      opacity: 1;
+      transform: scale(1);
+      pointer-events: auto;
+    }
+    .villa-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .villa-slide::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 55%, rgba(250, 245, 234, 0.72) 100%);
+    }
+
+    .slide-caption {
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 12px;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.82rem;
+      color: var(--ivory);
+    }
+    .slide-caption strong {
+      font-family: var(--font-serif);
+      font-weight: 500;
+      font-size: 0.88rem;
+    }
+    .slide-caption span {
+      font-size: 0.82rem;
+      padding: 3px 9px;
+      border-radius: 99px;
+      background: rgba(250, 245, 234, 0.55);
+      border: 1px solid rgba(74, 62, 38, 0.2);
+      backdrop-filter: blur(8px);
+    }
+
+    .gallery-dots {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      margin-top: 12px;
+    }
+    .gallery-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 99px;
+      background: rgba(74, 62, 38, 0.28);
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      padding: 0;
+    }
+    .gallery-dot.active {
+      width: 22px;
+      background: var(--ivory);
+    }
+
+    .gallery-arrow {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(250, 245, 234, 0.62);
+      border: 1px solid rgba(74, 62, 38, 0.25);
+      backdrop-filter: blur(10px);
+      color: var(--ivory);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      z-index: 3;
+      transition: all 0.25s ease;
+    }
+    .gallery-arrow:hover {
+      background: rgba(198, 168, 117, 0.35);
+      border-color: var(--gold-light);
+    }
+    .gallery-arrow.prev { left: 10px; }
+    .gallery-arrow.next { right: 10px; }
+    .gallery-arrow svg { width: 17px; height: 17px; }
+
+    /* ================= FACILITIES SECTION ================= */
+    .facilities-header {
+      text-align: center;
+      margin-bottom: clamp(22px, 4vw, 36px);
+    }
+    .facilities-header .eyebrow-centered {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: rgba(74, 62, 38, 0.85);
+      margin-bottom: 8px;
+    }
+    .facilities-header .eyebrow-centered::before,
+    .facilities-header .eyebrow-centered::after {
+      content: "";
+      width: 36px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold));
+    }
+    .facilities-header .eyebrow-centered::after {
+      background: linear-gradient(90deg, var(--gold), transparent);
+    }
+
+    .facilities-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(8px, 2vw, 16px);
+      max-width: 960px;
+      margin-inline: auto;
+    }
+
+    .facility-card {
+      border-radius: 18px;
+      padding: clamp(14px, 3vw, 22px) 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 9px;
+      background: linear-gradient(145deg, rgba(74, 62, 38, 0.1) 0%, rgba(250, 245, 234, 0.62) 100%);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(74, 62, 38, 0.18);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 10px 26px rgba(90, 70, 35, 0.16);
+      transition: transform 0.28s ease, border-color 0.28s ease, background 0.28s ease;
+      min-height: 98px;
+    }
+    .facility-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(198, 168, 117, 0.65);
+      background: linear-gradient(145deg, rgba(198, 168, 117, 0.16) 0%, rgba(250, 245, 234, 0.72) 100%);
+    }
+    .facility-card svg {
+      width: 24px;
+      height: 24px;
+      color: var(--ivory);
+      stroke-width: 1.65;
+      transition: color 0.25s ease, transform 0.25s ease;
+    }
+    .facility-card:hover svg {
+      color: var(--gold-light);
+      transform: scale(1.08);
+    }
+    .facility-card span {
+      font-size: clamp(0.72rem, 2.1vw, 0.84rem);
+      font-weight: 500;
+      line-height: 1.28;
+      color: var(--ivory);
+    }
+
+    /* ================= LOCATION SECTION ================= */
+    .location-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      align-items: center;
+    }
+
+    .location-visual {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      aspect-ratio: 16 / 10;
+      border: 1px solid rgba(74, 62, 38, 0.22);
+      box-shadow: 0 18px 40px rgba(90, 70, 35, 0.16);
+    }
+    .location-visual img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.8s ease;
+    }
+    .location-visual:hover img {
+      transform: scale(1.06);
+    }
+    .location-badge {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      padding: 6px 12px;
+      border-radius: 99px;
+      background: rgba(250, 245, 234, 0.68);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(74, 62, 38, 0.22);
+      font-size: 0.82rem;
+      color: var(--ivory);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .location-badge svg {
+      width: 13px;
+      height: 13px;
+      color: var(--gold);
+    }
+
+    .location-address {
+      font-size: 0.8rem;
+      color: rgba(74, 62, 38, 0.72);
+      margin-bottom: 14px;
+      line-height: 1.55;
+    }
+
+    /* ================= RESERVATION SECTION ================= */
+    .reservation-card {
+      border-radius: 24px;
+      padding: clamp(18px, 4vw, 32px);
+      background: linear-gradient(145deg, rgba(74, 62, 38, 0.12) 0%, rgba(250, 245, 234, 0.74) 100%);
+      backdrop-filter: blur(22px) saturate(150%);
+      -webkit-backdrop-filter: blur(22px) saturate(150%);
+      border: 1px solid rgba(74, 62, 38, 0.22);
+      box-shadow: 0 20px 54px rgba(90, 70, 35, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+    }
+
+    .reservation-header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 18px;
+      text-align: center;
+    }
+    .reservation-header svg {
+      width: 21px;
+      height: 21px;
+      color: var(--gold-light);
+    }
+    .reservation-header h3 {
+      font-family: var(--font-sans);
+      font-size: clamp(1.05rem, 3vw, 1.25rem);
+      font-weight: 600;
+      color: var(--ivory);
+      letter-spacing: -0.01em;
+    }
+
+    .booking-form {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    .input-field {
+      position: relative;
+      display: flex;
+      align-items: center;
+      background: rgba(250, 245, 234, 0.46);
+      border: 1px solid rgba(74, 62, 38, 0.2);
+      border-radius: 999px;
+      padding: 0 14px;
+      min-height: 46px;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+    }
+    .input-field:focus-within {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(198, 168, 117, 0.18);
+      background: rgba(250, 245, 234, 0.68);
+    }
+    .input-field.error {
+      border-color: #f87171;
+      box-shadow: 0 0 0 3px rgba(248, 113, 113, 0.18);
+    }
+    .input-field svg.field-icon {
+      width: 17px;
+      height: 17px;
+      color: rgba(74, 62, 38, 0.78);
+      flex-shrink: 0;
+      margin-right: 9px;
+    }
+
+    .input-field input,
+    .input-field select {
+      width: 100%;
+      background: transparent;
+      border: none;
+      outline: none;
+      font-size: 0.82rem;
+      color: var(--ivory);
+      padding-block: 10px;
+      min-width: 0;
+    }
+    .input-field input::placeholder {
+      color: rgba(74, 62, 38, 0.62);
+    }
+    .input-field input[type="date"] {
+      color-scheme: light;
+    }
+    .input-field select option {
+      background: #FBF6EC;
+      color: #2F3A2A;
+    }
+
+    .form-error-msg {
+      display: none;
+      font-size: 0.82rem;
+      color: #b91c1c;
+      padding-left: 14px;
+      margin-top: -6px;
+    }
+    .form-error-msg.show {
+      display: block;
+    }
+
+    .btn-whatsapp-submit {
+      width: 100%;
+      min-height: 50px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: linear-gradient(90deg, #15803D 0%, #16A34A 50%, #22C55E 100%);
+      color: #FFFFFF;
+      font-size: 0.92rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      cursor: pointer;
+      box-shadow: 0 10px 26px rgba(22, 163, 74, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .btn-whatsapp-submit:hover,
+    .btn-whatsapp-submit:active {
+      transform: translateY(-2px) scale(0.99);
+      filter: brightness(1.07);
+      box-shadow: 0 14px 32px rgba(22, 163, 74, 0.52);
+    }
+    .btn-whatsapp-submit svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .booking-note {
+      font-size: 0.82rem;
+      color: rgba(74, 62, 38, 0.65);
+      text-align: center;
+      margin-top: 2px;
+      line-height: 1.45;
+    }
+
+    /* ================= FOOTER ================= */
+    .footer {
+      border-top: 1px solid rgba(74, 62, 38, 0.12);
+      padding-top: 28px;
+      padding-bottom: calc(28px + var(--safe-bottom));
+      background: linear-gradient(180deg, transparent 0%, rgba(250, 245, 234, 0.85) 100%);
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid rgba(74, 62, 38, 0.1);
+    }
+
+    .footer-contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.8rem;
+      color: rgba(74, 62, 38, 0.82);
+      line-height: 1.45;
+    }
+    .footer-contact-item svg {
+      width: 17px;
+      height: 17px;
+      color: var(--gold-light);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .footer-tagline-row {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      padding-top: 18px;
+      text-align: center;
+    }
+    .footer-tagline {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.08rem;
+      color: var(--gold-light);
+      letter-spacing: 0.04em;
+    }
+    .footer-copy {
+      font-size: 0.82rem;
+      color: rgba(74, 62, 38, 0.52);
+    }
+
+    /* ================= FLOATING WHATSAPP BUTTON ================= */
+    .floating-wa {
+      position: fixed;
+      right: max(16px, var(--safe-right));
+      bottom: calc(18px + var(--safe-bottom));
+      z-index: 90;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #25D366 0%, #16A34A 100%);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 10px 26px rgba(22, 163, 74, 0.48), 0 0 0 2px rgba(255, 255, 255, 0.22);
+      color: #fff;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .floating-wa::before {
+      content: "";
+      position: absolute;
+      inset: -5px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(37, 211, 102, 0.45);
+      animation: waPulse 2.4s ease-out infinite;
+      pointer-events: none;
+    }
+    .floating-wa:hover {
+      transform: scale(1.08);
+      box-shadow: 0 14px 32px rgba(22, 163, 74, 0.65), 0 0 0 2px rgba(255, 255, 255, 0.35);
+    }
+    .floating-wa svg {
+      width: 27px;
+      height: 27px;
+      fill: currentColor;
+    }
+
+    @keyframes waPulse {
+      0% { transform: scale(0.92); opacity: 0.8; }
+      100% { transform: scale(1.28); opacity: 0; }
+    }
+
+    /* ================= MODALS (WATCH TOUR & ALL VILLAS) ================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 300;
+      background: rgba(250, 245, 234, 0.84);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: max(16px, var(--safe-top)) max(16px, var(--safe-left)) max(16px, var(--safe-bottom)) max(16px, var(--safe-right));
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.35s ease, visibility 0.35s ease;
+    }
+    .modal-backdrop.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .modal-card {
+      width: 100%;
+      max-width: 760px;
+      max-height: 88dvh;
+      overflow-y: auto;
+      border-radius: 26px;
+      padding: clamp(18px, 4vw, 28px);
+      background: linear-gradient(155deg, rgba(250, 245, 234, 0.94) 0%, rgba(250, 245, 234, 0.96) 100%);
+      border: 1px solid rgba(74, 62, 38, 0.22);
+      box-shadow: 0 28px 68px rgba(90, 70, 35, 0.16);
+      transform: translateY(18px) scale(0.97);
+      transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .modal-backdrop.open .modal-card {
+      transform: translateY(0) scale(1);
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .modal-title {
+      font-family: var(--font-serif);
+      font-size: 1.4rem;
+      color: var(--ivory);
+    }
+    .modal-close {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: rgba(74, 62, 38, 0.1);
+      border: 1px solid rgba(74, 62, 38, 0.2);
+      color: var(--ivory);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    /* Tour Slideshow inside Modal */
+    .tour-stage {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      margin-bottom: 14px;
+      border: 1px solid rgba(74, 62, 38, 0.16);
+    }
+    .tour-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: opacity 0.5s ease;
+    }
+    .tour-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .tour-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .tour-btn {
+      padding: 8px 14px;
+      border-radius: 99px;
+      background: rgba(74, 62, 38, 0.1);
+      border: 1px solid rgba(74, 62, 38, 0.22);
+      color: var(--ivory);
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
+    /* All Villas Grid inside Modal */
+    .all-villas-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .villa-detail-item {
+      border-radius: 16px;
+      overflow: hidden;
+      background: rgba(74, 62, 38, 0.055);
+      border: 1px solid rgba(74, 62, 38, 0.14);
+    }
+    .villa-detail-item img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+    .villa-detail-item .info {
+      padding: 10px 12px;
+    }
+    .villa-detail-item h4 {
+      font-family: var(--font-serif);
+      font-size: 0.98rem;
+      color: var(--ivory);
+      margin-bottom: 3px;
+    }
+    .villa-detail-item p {
+      font-size: 0.82rem;
+      color: rgba(74, 62, 38, 0.72);
+      line-height: 1.4;
+    }
+
+    /* Toast Notification */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(84px + var(--safe-bottom));
+      transform: translateX(-50%) translateY(20px);
+      z-index: 400;
+      padding: 11px 18px;
+      border-radius: 99px;
+      background: rgba(250, 245, 234, 0.95);
+      border: 1px solid var(--gold);
+      color: var(--ivory);
+      font-size: 0.8rem;
+      box-shadow: 0 12px 30px rgba(90, 70, 35, 0.16);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease, transform 0.3s ease;
+      max-width: 90vw;
+      text-align: center;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ================= SCROLL REVEAL ANIMATIONS ================= */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .delay-1 { transition-delay: 0.1s; }
+    .delay-2 { transition-delay: 0.2s; }
+    .delay-3 { transition-delay: 0.3s; }
+
+    /* ================= RESPONSIVE BREAKPOINTS ================= */
+    /* Exact Mockup Mobile Layout for Our Villas & Location on >= 360px */
+    @media (min-width: 600px) {
+      .villas-grid {
+        grid-template-columns: 1.04fr 0.96fr;
+        gap: 14px;
+      }
+      .villas-copy .section-title {
+        font-size: clamp(1.48rem, 5.1vw, 2rem);
+      }
+      .villas-copy .section-desc {
+        font-size: 0.82rem;
+        margin-bottom: 14px;
+      }
+      .villas-copy .btn-outline-pill {
+        padding: 8px 14px;
+        font-size: 0.82rem;
+        min-height: 40px;
+      }
+      .location-grid {
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 14px;
+      }
+      .location-copy .section-title {
+        font-size: clamp(1.42rem, 4.9vw, 2rem);
+      }
+      .location-copy .section-desc {
+        font-size: 0.82rem;
+        margin-bottom: 10px;
+      }
+      .location-copy .location-address {
+        display: none;
+      }
+      .location-copy .btn-outline-pill {
+        padding: 7px 12px;
+        font-size: 0.82rem;
+        min-height: 38px;
+      }
+      .form-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .input-field.guest-name-field {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (max-width: 379px) {
+      .facilities-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 768px) {
+      .desktop-nav-links {
+        display: flex;
+      }
+      .menu-btn {
+        display: none;
+      }
+      .navbar {
+        height: 66px;
+        padding: 0 26px;
+      }
+      .hero-content {
+        padding-bottom: 12px;
+      }
+      .amenities-strip {
+        padding: 16px 18px;
+        overflow-x: visible;
+      }
+      .amenity-chip {
+        flex-direction: row;
+        text-align: left;
+        gap: 10px;
+        min-width: 0;
+        padding: 4px 10px;
+      }
+      .amenity-chip span {
+        font-size: 0.82rem;
+      }
+      .villas-grid {
+        grid-template-columns: 0.92fr 1.08fr;
+        gap: 44px;
+      }
+      .villas-copy .section-title,
+      .location-copy .section-title {
+        font-size: 2.55rem;
+      }
+      .villas-copy .section-desc,
+      .location-copy .section-desc {
+        font-size: 0.94rem;
+      }
+      .location-copy .location-address {
+        display: block;
+      }
+      .location-grid {
+        grid-template-columns: 0.96fr 1.04fr;
+        gap: 38px;
+      }
+      .form-grid {
+        grid-template-columns: 1.1fr 1fr 1fr 0.9fr;
+      }
+      .input-field.guest-name-field {
+        grid-column: auto;
+      }
+      .footer-top {
+        grid-template-columns: 1.1fr 1fr 1.3fr;
+        align-items: center;
+        gap: 24px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+      }
+      .hero-bg {
+        transform: none !important;
+      }
+    }
+  
+    /* Tema krem: teks di atas foto tetap terang */
+    html { scroll-padding-top: calc(84px + var(--safe-top)); }
+    .hero-overlay { background: linear-gradient(180deg, rgba(20,16,8,.3) 0%, rgba(20,16,8,.45) 45%, rgba(20,16,8,.68) 80%, #F5EFE3 100%); }
+    .hero-eyebrow, .hero-title, .hero-desc, .btn-watch-tour, .hero .btn-glass-primary, .slide-caption { color: #FFF9EE; }
+    .hero-title .north-bali { color: #F0D9A8; }
+    .hero .play-circle { border-color: #FFF9EE; }
+    .btn-watch-tour svg { fill: #FFF9EE; }
+    .hero-actions { margin-bottom: 40px; }
+    .villa-slide::after { background: linear-gradient(180deg, transparent 55%, rgba(20,16,8,.7)); }
+    .slide-caption span { background: rgba(20,16,8,.55); }
+    .gallery-dot.active { background: #8F6F3A; }
+    @media (min-width: 768px) { .mobile-menu { display: none; } }
+  
+    h1, h2, .hero-title, .section-title, .modal-title { font-weight: 600; letter-spacing: 0; }
+    .section-title { font-size: clamp(2.2rem, 7vw, 3rem) !important; }
+    .section-desc, .hero-desc { font-size: 1rem !important; }
+    .lang-btn { margin-left: auto; margin-right: 8px; min-width: 44px; height: 42px; border-radius: 99px; border: 1px solid rgba(74,62,38,.3); background: transparent; font-weight: 700; cursor: pointer; }
+  
+    .rvh { text-align:center; text-transform:uppercase; font-family:'Manrope',sans-serif; font-size:1rem; letter-spacing:.08em; color:var(--gold); margin-bottom:22px; }
+    .rvh::after { content:""; display:block; width:40px; height:2px; background:var(--gold); margin:8px auto 0; }
+    .marquee { overflow:hidden; } .track { display:flex; width:max-content; animation:jalan 30s linear infinite; }
+    .marquee:hover .track, .marquee:active .track, .marquee:focus-within .track { animation-play-state:paused; }
+    @keyframes jalan { from { transform:translateX(-50%); } to { transform:none; } }
+    .rv { width:280px; margin-right:14px; padding:18px; background:#fff; border:1px solid #eadfca; border-radius:10px; display:flex; flex-direction:column; gap:8px; font-size:.9rem; }
+    .qm { font:700 3rem/.7 'Cormorant Garamond',serif; color:var(--gold); height:24px; }
+    .rv a { text-decoration:underline; font-size:.82rem; }
+    .who { display:flex; align-items:center; gap:10px; margin-top:auto; font-weight:700; font-size:.82rem; }
+    .who i { width:40px; height:40px; border-radius:50%; background:var(--gold); color:#fff; display:grid; place-items:center; font-style:normal; }
+    .who small { display:block; font-weight:400; } .who em { margin-left:auto; font-style:normal; color:#b98a2e; }
+    @media (prefers-reduced-motion:reduce) { .marquee { overflow-x:auto; } .track { animation:none; } }
+  </style>
+</head>
+<body>
+
+  <!-- ================= STICKY MOBILE-FIRST NAVBAR ================= -->
+  <header class="navbar-wrap">
+    <nav class="navbar" aria-label="Main Navigation">
+      <a href="#hero" class="brand" aria-label="ViLLa KANSANA Home">
+        <svg class="brand-lotus" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M20 5C17.5 10.5 17 16 20 21.5C23 16 22.5 10.5 20 5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M20 21.5C15.5 19.5 11.5 15.5 10 9.5C14.5 11 18 14 20 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M20 21.5C24.5 19.5 28.5 15.5 30 9.5C25.5 11 22 14 20 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M20 22C14 22 8.5 19 5.5 14.5C10.5 15.5 15.5 17.5 19 21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M20 22C26 22 31.5 19 34.5 14.5C29.5 15.5 24.5 17.5 21 21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M8 25.5C12.5 28.5 16.5 30 20 30C23.5 30 27.5 28.5 32 25.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M12 31.5C15 33 17.5 33.8 20 33.8C22.5 33.8 25 33 28 31.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="villa">ViLLa</span>
+          <span class="kansana">KANSANA</span>
+        </span>
+      </a>
+
+      <div class="desktop-nav-links" aria-label="Desktop Links">
+        <a href="#villas">Our Villas</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#location">Location</a>
+        <a href="#reservation">Reservation</a>
+      </div>
+
+      <button type="button" class="lang-btn" id="langBtn" aria-label="Ganti ke Bahasa Indonesia">ID</button>
+      <button class="menu-btn" id="openMenuBtn" aria-label="Open Menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" id="menuFallbackIcon">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ================= FULLSCREEN MOBILE GLASS MENU ================= -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Navigation Menu">
+    <div class="mobile-menu-header">
+      <div class="brand">
+        <svg class="brand-lotus" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M20 5C17.5 10.5 17 16 20 21.5C23 16 22.5 10.5 20 5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M20 21.5C15.5 19.5 11.5 15.5 10 9.5C14.5 11 18 14 20 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M20 21.5C24.5 19.5 28.5 15.5 30 9.5C25.5 11 22 14 20 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M20 22C14 22 8.5 19 5.5 14.5C10.5 15.5 15.5 17.5 19 21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M20 22C26 22 31.5 19 34.5 14.5C29.5 15.5 24.5 17.5 21 21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M8 25.5C12.5 28.5 16.5 30 20 30C23.5 30 27.5 28.5 32 25.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">
+          <span class="villa">ViLLa</span>
+          <span class="kansana">KANSANA</span>
+        </span>
+      </div>
+      <button class="menu-btn" id="closeMenuBtn" aria-label="Close Menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-menu-links">
+      <a href="#hero" class="menu-link"><span>Home</span><span class="num">01</span></a>
+      <a href="#villas" class="menu-link"><span>Our Villas</span><span class="num">02</span></a>
+      <a href="#facilities" class="menu-link"><span>Facilities</span><span class="num">03</span></a>
+      <a href="#location" class="menu-link"><span>Location</span><span class="num">04</span></a>
+      <a href="#reservation" class="menu-link"><span>Reservation</span><span class="num">05</span></a>
+    </div>
+
+    <div class="mobile-menu-footer">
+      <div><strong>WhatsApp:</strong> 0812-5434-308 / 0823-7497-5659</div>
+      <div>Jl. Pantai Kerobokan, Desa Kerobokan, Kec. Sawan, Buleleng, Bali 81119</div>
+      <div style="color: var(--gold-light); font-family: var(--font-serif); font-style: italic;">Stay · Relax · Enjoy</div>
+    </div>
+  </div>
+
+  <main>
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero" id="hero">
+      <div class="hero-bg-wrap" aria-hidden="true">
+        <img
+          class="hero-bg"
+          id="heroParallaxImg"
+          src="img/pool.webp"
+          alt="Private pool and terrace at ViLLa KANSANA"
+          fetchpriority="high"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-content">
+        <div class="hero-eyebrow reveal">VILLA KANSANA SINGARAJA</div>
+        <h1 class="hero-title reveal delay-1">
+          <span class="line">Your Private</span>
+          <span class="line">Escape in</span>
+          <span class="north-bali">North Bali.</span>
+        </h1>
+        <p class="hero-desc reveal delay-2">
+          A peaceful retreat surrounded by tropical nature, designed for comfort, privacy, and unforgettable moments.
+        </p>
+
+        <div class="hero-actions reveal delay-3">
+          <a href="#villas" class="btn-glass-primary">
+            <span>Explore Villa</span>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+            </svg>
+          </a>
+
+          <button type="button" class="btn-watch-tour" id="watchTourBtn">
+            <span class="play-circle">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <polygon points="7 4 20 12 7 20 7 4"></polygon>
+              </svg>
+            </span>
+            <span>Watch Tour</span>
+          </button>
+        </div>
+
+        
+      </div>
+    </section>
+
+    <!-- ================= OUR VILLAS SECTION ================= -->
+    <section class="section" id="villas">
+      <div class="container">
+        <div class="villas-grid">
+          <div class="villas-copy reveal">
+            
+            <h2 class="section-title">
+              Luxurious Stay<br>with Tropical <span class="gold-italic">Vibes.</span>
+            </h2>
+            <p class="section-desc">
+              Modern design, natural atmosphere, and complete facilities for your comfort.
+            </p>
+            <button type="button" class="btn-outline-pill" id="viewAllVillasBtn">
+              <span>View All Villas</span>
+              <i data-lucide="arrow-right"></i>
+            </button>
+          </div>
+
+          <div class="villa-gallery-wrap reveal delay-1">
+            <div class="villa-card-frame" id="villaCarousel">
+              <div class="villa-slides">
+                <!-- Slide 1: Master Bedroom -->
+                <div class="villa-slide active">
+                  <img
+                    src="img/bedroom.webp"
+                    alt="Luxurious master bedroom with warm wooden paneling and tropical garden view at ViLLa KANSANA"
+                    loading="lazy"
+                  />
+                  <div class="slide-caption">
+                    <strong>Master Bedroom Suite</strong>
+                    <span>Pool Access</span>
+                  </div>
+                </div>
+                <!-- Slide 2: Private Pool & Patio -->
+                <div class="villa-slide">
+                  <img
+                    src="img/pool.webp"
+                    alt="Private tropical swimming pool and sun loungers at ViLLa KANSANA"
+                    loading="lazy"
+                  />
+                  <div class="slide-caption">
+                    <strong>Private Pool & Patio</strong>
+                    <span>Outdoor Seating</span>
+                  </div>
+                </div>
+                <!-- Slide 3: Kitchen & Lounge -->
+                <div class="villa-slide">
+                  <img
+                    src="img/kitchen.webp"
+                    alt="Fully equipped modern kitchen and bar counter at ViLLa KANSANA"
+                    loading="lazy"
+                  />
+                  <div class="slide-caption">
+                    <strong>Kitchen & Living Bar</strong>
+                    <span>Fully Equipped</span>
+                  </div>
+                </div>
+                <!-- Slide 4: Tropical Bathroom & Vanity -->
+                <div class="villa-slide">
+                  <img
+                    src="img/dressing.webp"
+                    alt="Elegant tropical bathroom and vanity area at ViLLa KANSANA"
+                    loading="lazy"
+                  />
+                  <div class="slide-caption">
+                    <strong>Vanity & En-Suite Bath</strong>
+                    <span>Modern Comfort</span>
+                  </div>
+                </div>
+              </div>
+
+              <button type="button" class="gallery-arrow prev" id="prevSlideBtn" aria-label="Previous photo">
+                <i data-lucide="chevron-left"></i>
+              </button>
+              <button type="button" class="gallery-arrow next" id="nextSlideBtn" aria-label="Next photo">
+                <i data-lucide="chevron-right"></i>
+              </button>
+            </div>
+
+            <div class="gallery-dots" id="galleryDots" role="tablist" aria-label="Villa photo gallery pagination"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= COMPLETE FACILITIES SECTION ================= -->
+    <section class="section" id="facilities">
+      <div class="container">
+        <div class="facilities-header reveal">
+          
+          <h2 class="section-title">Complete Facilities</h2>
+        </div>
+
+        <div class="facilities-grid">
+          <div class="facility-card reveal">
+            <i data-lucide="waves"></i>
+            <span>Private<br>Swimming Pool</span>
+          </div>
+          <div class="facility-card reveal delay-1">
+            <i data-lucide="wifi"></i>
+            <span>Free Wi-Fi</span>
+          </div>
+          <div class="facility-card reveal delay-2">
+            <i data-lucide="car"></i>
+            <span>Private Parking</span>
+          </div>
+          <div class="facility-card reveal">
+            <i data-lucide="cooking-pot"></i>
+            <span>Fully Equipped<br>Kitchen</span>
+          </div>
+          <div class="facility-card reveal delay-1">
+            <i data-lucide="leaf"></i>
+            <span>Garden &<br>Relaxing Area</span>
+          </div>
+          <div class="facility-card reveal delay-2">
+            <i data-lucide="shield-check"></i>
+            <span>Security</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LOCATION SECTION ================= -->
+    <section class="section" id="reviews"><div class="container"><h2 class="rvh">What Our Guests Say</h2><div class="marquee"><div class="track" id="track"><div class="rv"><b class="qm">“</b><p>Rated <strong>4.97 / 5</strong> by our guests.</p><a target="_blank" rel="noopener" href="https://www.airbnb.com/rooms/1308336902730091586">31 reviews</a><div class="who"><i>1</i><span>ViLLa KANSANA #1<small>Airbnb</small></span><em>★★★★★</em></div></div><div class="rv"><b class="qm">“</b><p>Rated <strong>5.0 / 5</strong> by our guests.</p><a target="_blank" rel="noopener" href="https://www.airbnb.com/rooms/1322105948800176868">46 reviews</a><div class="who"><i>2</i><span>ViLLa KANSANA #2<small>Airbnb</small></span><em>★★★★★</em></div></div></div></div></div></section>
+
+    <section class="section" id="location">
+      <div class="container">
+        <div class="location-grid">
+          <div class="location-copy reveal">
+            
+            <h2 class="section-title">
+              Strategic Location<br>in Sawan, <span class="gold-italic">Buleleng</span>
+            </h2>
+            <p class="section-desc">
+              Experience the peaceful atmosphere of North Bali.
+            </p>
+            <p class="location-address">
+              Jl. Pantai Kerobokan, Desa Kerobokan, Kec. Sawan, Kabupaten Buleleng, Bali 81119.
+            </p>
+            <iframe title="Map of ViLLa KANSANA address" loading="lazy" style="width:100%;height:200px;border:0;border-radius:16px;margin-bottom:12px" src="https://www.google.com/maps?q=Jl.+Pantai+Kerobokan,+Kerobokan,+Sawan,+Buleleng,+Bali+81119&output=embed"></iframe>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Jl.+Pantai+Kerobokan,+Desa+Kerobokan,+Kec.+Sawan,+Kabupaten+Buleleng,+Bali+81119"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-outline-pill"
+            >
+              <i data-lucide="map-pin"></i>
+              <span>Open in Google Maps</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="location-visual reveal delay-1">
+            <img
+              src="img/aerial.webp"
+              alt="ViLLa KANSANA seen from above"
+              loading="lazy"
+            />
+            <div class="location-badge">
+              <i data-lucide="compass"></i>
+              <span>Sawan · North Bali</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= RESERVATION SECTION ================= -->
+    <section class="section" id="reservation" style="padding-top: 12px;">
+      <div class="container">
+        <div class="reservation-card reveal">
+          <div class="reservation-header">
+            <i data-lucide="calendar-days"></i>
+            <h3>Check Availability</h3>
+          </div>
+
+          <form class="booking-form" id="bookingForm" novalidate>
+            <div class="form-grid">
+              <div class="input-field guest-name-field" id="fieldName">
+                <i data-lucide="user" class="field-icon"></i>
+                <input
+                  type="text"
+                  id="guestName"
+                  name="guestName"
+                  placeholder="Full Name (Guest)"
+                  autocomplete="name"
+                  required
+                  aria-label="Guest Full Name"
+                />
+              </div>
+
+              <div class="input-field" id="fieldCheckin">
+                <i data-lucide="calendar" class="field-icon"></i>
+                <input
+                  type="date"
+                  id="checkinDate"
+                  name="checkinDate"
+                  required
+                  aria-label="Check-in Date"
+                />
+              </div>
+
+              <div class="input-field" id="fieldCheckout">
+                <i data-lucide="calendar-check" class="field-icon"></i>
+                <input
+                  type="date"
+                  id="checkoutDate"
+                  name="checkoutDate"
+                  required
+                  aria-label="Check-out Date"
+                />
+              </div>
+
+              <div class="input-field" id="fieldGuests">
+                <i data-lucide="users" class="field-icon"></i>
+                <select id="guestCount" name="guestCount" required aria-label="Number of Guests">
+                  <option value="" disabled selected>Guests</option>
+                  <option value="1 Guest">1 Guest</option>
+                  <option value="2 Guests">2 Guests</option>
+                  <option value="3 Guests">3 Guests</option>
+                  <option value="4 Guests">4 Guests</option>
+                  <option value="5 Guests">5 Guests</option>
+                  <option value="6 Guests">6 Guests</option>
+                  <option value="7+ Guests">7+ Guests</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-error-msg" id="formError" role="alert"></div>
+
+            <button type="submit" class="btn-whatsapp-submit">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="19" height="19" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+              <span>Send Reservation via WhatsApp</span>
+              <i data-lucide="arrow-right"></i>
+            </button>
+
+            <p class="booking-note">
+              Sends a reservation request to <strong>0812-5434-308</strong> (Alt: 0823-7497-5659). Availability and total rate are confirmed personally via WhatsApp.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#hero" class="brand" aria-label="ViLLa KANSANA">
+          <svg class="brand-lotus" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M20 5C17.5 10.5 17 16 20 21.5C23 16 22.5 10.5 20 5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+            <path d="M20 21.5C15.5 19.5 11.5 15.5 10 9.5C14.5 11 18 14 20 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M20 21.5C24.5 19.5 28.5 15.5 30 9.5C25.5 11 22 14 20 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M20 22C14 22 8.5 19 5.5 14.5C10.5 15.5 15.5 17.5 19 21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M20 22C26 22 31.5 19 34.5 14.5C29.5 15.5 24.5 17.5 21 21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M8 25.5C12.5 28.5 16.5 30 20 30C23.5 30 27.5 28.5 32 25.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-text">
+            <span class="villa">ViLLa</span>
+            <span class="kansana">KANSANA</span>
+          </span>
+        </a>
+
+        <div class="footer-contact-item">
+          <i data-lucide="phone"></i>
+          <div>
+            <a href="https://wa.me/628125434308" target="_blank" rel="noopener noreferrer">0812-5434-308</a><br>
+            <a href="https://wa.me/6282374975659" target="_blank" rel="noopener noreferrer">0823-7497-5659</a>
+          </div>
+        </div>
+
+        <div class="footer-contact-item">
+          <i data-lucide="map-pin"></i>
+          <div>
+            Jl. Pantai Kerobokan, Desa Kerobokan, Kec. Sawan, Kabupaten Buleleng, Bali 81119
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-tagline-row">
+        <div class="footer-tagline">Stay · Relax · Enjoy</div>
+        <div class="footer-copy">© <span id="yearSpan">2025</span> ViLLa KANSANA Singaraja. All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= FLOATING WHATSAPP BUTTON ================= -->
+  <a
+    href="https://wa.me/628125434308?text=Hello%20ViLLa%20KANSANA%2C%20I%20would%20like%20to%20inquire%20about%20staying%20at%20your%20villa%20in%20North%20Bali."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-wa"
+    aria-label="Chat with ViLLa KANSANA on WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <!-- ================= WATCH TOUR MODAL ================= -->
+  <div class="modal-backdrop" id="tourModal" role="dialog" aria-modal="true" aria-label="ViLLa KANSANA Virtual Tour">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 class="modal-title">ViLLa KANSANA — Villa Tour</h3>
+        <button type="button" class="modal-close" data-close-modal="tourModal" aria-label="Close Tour Modal">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div class="tour-stage">
+        <img id="tourImage" src="img/pool.webp" alt="ViLLa KANSANA tour preview" />
+      </div>
+      <p id="tourCaption" style="font-size: 0.86rem; color: rgba(245,240,230,0.82); margin-bottom: 14px; line-height: 1.5;">
+        Take a look at the pool, interiors, and surroundings of ViLLa KANSANA.</p>
+      <div class="tour-bar">
+        <div class="tour-controls">
+          <button type="button" class="tour-btn" id="tourPrevBtn">← Prev</button>
+          <button type="button" class="tour-btn" id="tourNextBtn">Next →</button>
+        </div>
+        <a href="#reservation" class="btn-glass-primary" data-close-modal="tourModal" style="min-height: 40px; padding: 8px 18px; font-size: 0.82rem;">
+          Reserve Your Stay
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= VIEW ALL VILLAS MODAL ================= -->
+  <div class="modal-backdrop" id="villasModal" role="dialog" aria-modal="true" aria-label="All ViLLa KANSANA Galleries and Details">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 class="modal-title">Our Villas & Spaces</h3>
+        <button type="button" class="modal-close" data-close-modal="villasModal" aria-label="Close Villas Modal">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <p style="font-size: 0.84rem; color: rgba(245,240,230,0.78); margin-bottom: 14px;">
+        ViLLa KANSANA offers private tropical villas in Sawan, Buleleng — featuring en-suite bedrooms, private swimming pools, sun terraces, and complete kitchen facilities.
+      </p>
+      <div class="all-villas-grid">
+        <div class="villa-detail-item">
+          <img src="img/bedroom.webp" alt="Master Bedroom with Pool View" loading="lazy" />
+          <div class="info">
+            <h4>Master Bedroom Suite</h4>
+            <p>Air conditioning, wooden slat accents, and sliding glass doors to the pool.</p>
+          </div>
+        </div>
+        <div class="villa-detail-item">
+          <img src="img/pool.webp" alt="Private Pool and Sun Patio" loading="lazy" />
+          <div class="info">
+            <h4>Private Pool & Patio</h4>
+            <p>Private pool with umbrella shade and outdoor chairs.</p>
+          </div>
+        </div>
+        <div class="villa-detail-item">
+          <img src="img/kitchen.webp" alt="Fully Equipped Kitchen and Bar" loading="lazy" />
+          <div class="info">
+            <h4>Kitchen & Living Bar</h4>
+            <p>Bar counter with stools and a kitchen area.</p>
+          </div>
+        </div>
+        <div class="villa-detail-item">
+          <img src="img/dressing.webp" alt="Vanity and En-suite Bathroom" loading="lazy" />
+          <div class="info">
+            <h4>Vanity & En-Suite Bath</h4>
+            <p>Vanity mirror, built-in shelves, and an en-suite bathroom.</p>
+          </div>
+        </div>
+      </div>
+      <div style="display: flex; justify-content: flex-end;">
+        <a href="#reservation" class="btn-glass-primary" data-close-modal="villasModal">
+          <span>Check Availability</span>
+          <i data-lucide="arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Initialize Lucide icons if loaded
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+
+      // Set current year
+      const yearSpan = document.getElementById('yearSpan');
+      if (yearSpan) yearSpan.textContent = new Date().getFullYear();
+
+      // ================= MOBILE MENU =================
+      const openMenuBtn = document.getElementById('openMenuBtn');
+      const closeMenuBtn = document.getElementById('closeMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const menuLinks = document.querySelectorAll('.menu-link');
+
+      function setMenuState(open) {
+        mobileMenu.classList.toggle('open', open);
+        openMenuBtn.setAttribute('aria-expanded', String(open));
+        document.body.style.overflow = open ? 'hidden' : '';
+      }
+
+      openMenuBtn.addEventListener('click', () => setMenuState(true));
+      closeMenuBtn.addEventListener('click', () => setMenuState(false));
+      menuLinks.forEach(link => link.addEventListener('click', () => setMenuState(false)));
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          setMenuState(false);
+          closeAllModals();
+        }
+      });
+
+      // ================= SCROLL REVEAL (INTERSECTION OBSERVER) =================
+      const revealElements = document.querySelectorAll('.reveal');
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      if (prefersReducedMotion) {
+        revealElements.forEach(el => el.classList.add('visible'));
+      } else if ('IntersectionObserver' in window) {
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, {
+          rootMargin: '0px 0px -8% 0px',
+          threshold: 0.08
+        });
+        revealElements.forEach(el => revealObserver.observe(el));
+      } else {
+        revealElements.forEach(el => el.classList.add('visible'));
+      }
+
+      // ================= HERO SUBTLE PARALLAX =================
+      const heroImg = document.getElementById('heroParallaxImg');
+      if (heroImg && !prefersReducedMotion) {
+        let ticking = false;
+        window.addEventListener('scroll', () => {
+          if (!ticking) {
+            window.requestAnimationFrame(() => {
+              const scrolled = window.scrollY;
+              if (scrolled < window.innerHeight * 1.1) {
+                heroImg.style.transform = `translateY(${scrolled * 0.16}px) scale(1.03)`;
+              }
+              ticking = false;
+            });
+            ticking = true;
+          }
+        }, { passive: true });
+      }
+
+      // ================= OUR VILLAS CAROUSEL =================
+      const slides = document.querySelectorAll('.villa-slide');
+      const dotsContainer = document.getElementById('galleryDots');
+      const prevBtn = document.getElementById('prevSlideBtn');
+      const nextBtn = document.getElementById('nextSlideBtn');
+      let currentSlide = 0;
+      let slideTimer = null;
+
+      slides.forEach((_, index) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'gallery-dot' + (index === 0 ? ' active' : '');
+        dot.setAttribute('aria-label', `Show villa image ${index + 1}`);
+        dot.addEventListener('click', () => goToSlide(index));
+        dotsContainer.appendChild(dot);
+      });
+
+      const dots = dotsContainer.querySelectorAll('.gallery-dot');
+
+      function goToSlide(index) {
+        currentSlide = (index + slides.length) % slides.length;
+        slides.forEach((slide, i) => slide.classList.toggle('active', i === currentSlide));
+        dots.forEach((dot, i) => dot.classList.toggle('active', i === currentSlide));
+      }
+
+      function startAutoSlide() {
+        if (prefersReducedMotion) return;
+        stopAutoSlide();
+        slideTimer = setInterval(() => goToSlide(currentSlide + 1), 4800);
+      }
+      function stopAutoSlide() {
+        if (slideTimer) clearInterval(slideTimer);
+      }
+
+      prevBtn.addEventListener('click', () => { goToSlide(currentSlide - 1); startAutoSlide(); });
+      nextBtn.addEventListener('click', () => { goToSlide(currentSlide + 1); startAutoSlide(); });
+
+      const carouselEl = document.getElementById('villaCarousel');
+      carouselEl.addEventListener('mouseenter', stopAutoSlide);
+      carouselEl.addEventListener('mouseleave', startAutoSlide);
+      carouselEl.addEventListener('touchstart', stopAutoSlide, { passive: true });
+      carouselEl.addEventListener('touchend', startAutoSlide, { passive: true });
+      startAutoSlide();
+
+      // Geser foto dengan jari
+      let startX = 0;
+      carouselEl.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, { passive: true });
+      carouselEl.addEventListener('touchend', e => {
+        const dx = e.changedTouches[0].clientX - startX;
+        if (Math.abs(dx) > 40) goToSlide(currentSlide + (dx < 0 ? 1 : -1));
+      }, { passive: true });
+
+      // ================= MODALS (WATCH TOUR & ALL VILLAS) =================
+      const tourModal = document.getElementById('tourModal');
+      const villasModal = document.getElementById('villasModal');
+      const watchTourBtn = document.getElementById('watchTourBtn');
+      const viewAllVillasBtn = document.getElementById('viewAllVillasBtn');
+
+      const tourSlides = [
+        {
+          img: 'img/pool.webp',
+          caption: 'The private pool and terrace at ViLLa KANSANA.'
+        },
+        {
+          img: 'img/bedroom.webp',
+          caption: 'Bedroom with wooden accents and a view to the pool.'
+        },
+        {
+          img: 'img/kitchen.webp',
+          caption: 'Kitchen and bar area.'
+        },
+        {
+          img: 'img/aerial.webp',
+          caption: 'ViLLa KANSANA seen from above.'
+        }
+      ];
+      let tourIndex = 0;
+
+      function updateTourSlide() {
+        const item = tourSlides[tourIndex];
+        document.getElementById('tourImage').src = item.img;
+        document.getElementById('tourCaption').textContent = item.caption;
+      }
+
+      function openModal(modalEl) {
+        modalEl.classList.add('open');
+        setTimeout(() => modalEl.querySelector('.modal-close').focus(), 80);
+        document.body.style.overflow = 'hidden';
+      }
+      function closeModal(modalEl) {
+        modalEl.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+      function closeAllModals() {
+        [tourModal, villasModal].forEach(m => m.classList.remove('open'));
+        if (!mobileMenu.classList.contains('open')) {
+          document.body.style.overflow = '';
+        }
+      }
+
+      watchTourBtn.addEventListener('click', () => {
+        tourIndex = 0;
+        updateTourSlide();
+        openModal(tourModal);
+      });
+
+      viewAllVillasBtn.addEventListener('click', () => openModal(villasModal));
+
+      document.getElementById('tourPrevBtn').addEventListener('click', () => {
+        tourIndex = (tourIndex - 1 + tourSlides.length) % tourSlides.length;
+        updateTourSlide();
+      });
+      document.getElementById('tourNextBtn').addEventListener('click', () => {
+        tourIndex = (tourIndex + 1) % tourSlides.length;
+        updateTourSlide();
+      });
+
+      document.querySelectorAll('[data-close-modal]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const targetId = btn.getAttribute('data-close-modal');
+          const targetModal = document.getElementById(targetId);
+          if (targetModal) closeModal(targetModal);
+        });
+      });
+
+      [tourModal, villasModal].forEach(modal => {
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) closeModal(modal);
+        });
+      });
+
+      // ================= RESERVATION FORM & WHATSAPP VALIDATION =================
+      const bookingForm = document.getElementById('bookingForm');
+      const guestNameInput = document.getElementById('guestName');
+      const checkinInput = document.getElementById('checkinDate');
+      const checkoutInput = document.getElementById('checkoutDate');
+      const guestCountSelect = document.getElementById('guestCount');
+      const formError = document.getElementById('formError');
+      const toast = document.getElementById('toast');
+
+      // Set minimum date to today
+      const today = new Date();
+      const yyyy = today.getFullYear();
+      const mm = String(today.getMonth() + 1).padStart(2, '0');
+      const dd = String(today.getDate()).padStart(2, '0');
+      const todayStr = `${yyyy}-${mm}-${dd}`;
+      checkinInput.min = todayStr;
+      checkoutInput.min = todayStr;
+
+      checkinInput.addEventListener('change', () => {
+        if (checkinInput.value) {
+          const nextDay = new Date(checkinInput.value + 'T00:00:00');
+          nextDay.setDate(nextDay.getDate() + 1);
+          const ny = nextDay.getFullYear();
+          const nm = String(nextDay.getMonth() + 1).padStart(2, '0');
+          const nd = String(nextDay.getDate()).padStart(2, '0');
+          checkoutInput.min = `${ny}-${nm}-${nd}`;
+          if (checkoutInput.value && checkoutInput.value <= checkinInput.value) {
+            checkoutInput.value = `${ny}-${nm}-${nd}`;
+          }
+        }
+      });
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 3200);
+      }
+
+      bookingForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        formError.classList.remove('show');
+
+        // Clear previous error highlights
+        ['fieldName', 'fieldCheckin', 'fieldCheckout', 'fieldGuests'].forEach(id => {
+          document.getElementById(id).classList.remove('error');
+        });
+
+        const nameVal = guestNameInput.value.trim();
+        const checkinVal = checkinInput.value;
+        const checkoutVal = checkoutInput.value;
+        const guestsVal = guestCountSelect.value;
+
+        if (nameVal.length < 2) {
+          document.getElementById('fieldName').classList.add('error');
+          formError.textContent = 'Please enter your full name (guest name).';
+          formError.classList.add('show');
+          guestNameInput.focus();
+          return;
+        }
+
+        if (!checkinVal) {
+          document.getElementById('fieldCheckin').classList.add('error');
+          formError.textContent = 'Please select a check-in date.';
+          formError.classList.add('show');
+          checkinInput.focus();
+          return;
+        }
+
+        if (checkinVal < todayStr) {
+          document.getElementById('fieldCheckin').classList.add('error');
+          formError.textContent = 'Check-in date cannot be in the past.';
+          formError.classList.add('show');
+          return;
+        }
+
+        if (!checkoutVal) {
+          document.getElementById('fieldCheckout').classList.add('error');
+          formError.textContent = 'Please select a check-out date.';
+          formError.classList.add('show');
+          checkoutInput.focus();
+          return;
+        }
+
+        if (checkoutVal <= checkinVal) {
+          document.getElementById('fieldCheckout').classList.add('error');
+          formError.textContent = 'Check-out date must be after check-in date.';
+          formError.classList.add('show');
+          checkoutInput.focus();
+          return;
+        }
+
+        if (!guestsVal) {
+          document.getElementById('fieldGuests').classList.add('error');
+          formError.textContent = 'Please select the number of guests.';
+          formError.classList.add('show');
+          guestCountSelect.focus();
+          return;
+        }
+
+        // Format dates nicely
+        const formatDate = (iso) => {
+          const d = new Date(iso + 'T00:00:00');
+          return d.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
+        };
+
+        const message = [
+          'Hello ViLLa KANSANA, I would like to request a reservation:',
+          '',
+          `• Guest Name: ${nameVal}`,
+          `• Check-in Date: ${formatDate(checkinVal)}`,
+          `• Check-out Date: ${formatDate(checkoutVal)}`,
+          `• Number of Guests: ${guestsVal}`,
+          `• Nights: ${Math.round((new Date(checkoutVal) - new Date(checkinVal)) / 86400000)}`,
+          '',
+          'Please confirm availability and total rate. Thank you!'
+        ].join('\n');
+
+        const text = document.documentElement.lang === 'id'
+          ? message.replace('Hello ViLLa KANSANA, I would like to request a reservation:', 'Halo ViLLa KANSANA, saya ingin reservasi:').replace('Guest Name', 'Nama').replace('Check-in Date', 'Tanggal check-in').replace('Check-out Date', 'Tanggal check-out').replace('Number of Guests', 'Jumlah tamu').replace(/Guests?$/m, 'orang').replace('Nights', 'Jumlah malam').replace('Please confirm availability and total rate. Thank you!', 'Mohon info ketersediaan dan total harga. Terima kasih!')
+          : message;
+        const waUrl = `https://wa.me/628125434308?text=${encodeURIComponent(text)}`;
+        showToast('Opening WhatsApp with your reservation request...');
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+      });
+    });
+  </script>
+  <script>
+  // ULASAN ASLI: { nama: "Nama tamu", asal: "Kota, Negara", teks: "Kata-kata tamu", bintang: 5 },
+  const REVIEWS = [];
+  (() => {
+    const track = document.getElementById('track');
+    REVIEWS.forEach(r => {
+      const c = track.firstElementChild.cloneNode(true);
+      c.querySelector('p').textContent = r.teks;
+      c.querySelector('a').remove();
+      c.querySelector('.who i').textContent = r.nama[0];
+      const n = c.querySelector('.who span'); n.textContent = r.nama;
+      n.appendChild(document.createElement('small')).textContent = r.asal;
+      c.querySelector('em').textContent = '★'.repeat(r.bintang);
+      track.appendChild(c);
+    });
+    const cards = [...track.children];
+    [1, 2, 3].forEach(() => cards.forEach(c => { const k = c.cloneNode(true); k.setAttribute('aria-hidden', 'true'); track.appendChild(k); }));
+  })();
+  </script>
+  <script>
+  (() => {
+    const D = {"What Our Guests Say": "Kata Tamu Kami", "Rated": "Dinilai", "by our guests.": "oleh tamu kami.", "31 reviews": "31 ulasan", "46 reviews": "46 ulasan", "Home": "Beranda", "Our Villas": "Villa Kami", "Facilities": "Fasilitas", "Location": "Lokasi", "Reservation": "Reservasi", "Your Private": "Tempat Pribadi", "Escape in": "untuk Rehat di", "North Bali.": "Bali Utara.", "A peaceful retreat surrounded by tropical nature, designed for comfort, privacy, and unforgettable moments.": "Tempat istirahat yang tenang di tengah alam tropis, dirancang untuk kenyamanan, privasi, dan momen tak terlupakan.", "Explore Villa": "Lihat Villa", "Watch Tour": "Tur Foto", "Luxurious Stay": "Menginap Mewah", "with Tropical": "Bernuansa", "Vibes.": "Tropis.", "Modern design, natural atmosphere, and complete facilities for your comfort.": "Desain modern, suasana alami, dan fasilitas lengkap untuk kenyamanan Anda.", "View All Villas": "Lihat Semua", "Complete Facilities": "Fasilitas Lengkap", "Private": "Kolam", "Swimming Pool": "Renang Pribadi", "Free Wi-Fi": "Wi-Fi Gratis", "Private Parking": "Parkir Pribadi", "Fully Equipped": "Dapur", "Kitchen": "Lengkap", "Garden &": "Taman &", "Relaxing Area": "Area Santai", "Security": "Keamanan", "Strategic Location": "Lokasi Strategis", "in Sawan,": "di Sawan,", "Experience the peaceful atmosphere of North Bali.": "Rasakan suasana tenang Bali Utara.", "Open in Google Maps": "Buka di Google Maps", "Check Availability": "Cek Ketersediaan", "Guests": "Tamu", "1 Guest": "1 Tamu", "Send Reservation via WhatsApp": "Kirim Reservasi via WhatsApp", "Sends a reservation request to": "Permintaan reservasi dikirim ke", "(Alt: 0823-7497-5659). Availability and total rate are confirmed personally via WhatsApp.": "(Alt: 0823-7497-5659). Ketersediaan dan total harga dikonfirmasi langsung lewat WhatsApp.", "Reserve Your Stay": "Pesan Sekarang", "← Prev": "← Sebelumnya", "Next →": "Berikutnya →", "Our Villas & Spaces": "Villa & Ruangan Kami", "ViLLa KANSANA — Villa Tour": "ViLLa KANSANA — Tur Villa", "Take a look at the pool, interiors, and surroundings of ViLLa KANSANA.": "Lihat kolam, interior, dan sekitar ViLLa KANSANA.", "The private pool and terrace at ViLLa KANSANA.": "Kolam renang pribadi dan teras ViLLa KANSANA.", "Bedroom with wooden accents and a view to the pool.": "Kamar tidur beraksen kayu menghadap kolam.", "Kitchen and bar area.": "Area dapur dan bar.", "ViLLa KANSANA seen from above.": "ViLLa KANSANA dilihat dari atas.", "ViLLa KANSANA offers private tropical villas in Sawan, Buleleng — featuring en-suite bedrooms, private swimming pools, sun terraces, and complete kitchen facilities.": "ViLLa KANSANA menawarkan villa tropis pribadi di Sawan, Buleleng, dengan kamar mandi dalam, kolam renang pribadi, teras, dan dapur lengkap.", "Master Bedroom Suite": "Kamar Tidur Utama", "Private Pool & Patio": "Kolam & Teras", "Kitchen & Living Bar": "Dapur & Bar", "Vanity & En-Suite Bath": "Meja Rias & Kamar Mandi", "Pool Access": "Akses Kolam", "Outdoor Seating": "Kursi Luar", "Modern Comfort": "Nyaman Modern", "Air conditioning, wooden slat accents, and sliding glass doors to the pool.": "AC, aksen bilah kayu, dan pintu kaca geser ke kolam.", "Private pool with umbrella shade and outdoor chairs.": "Kolam pribadi dengan payung dan kursi luar.", "Bar counter with stools and a kitchen area.": "Meja bar, kursi tinggi, dan area dapur.", "Vanity mirror, built-in shelves, and an en-suite bathroom.": "Cermin rias, rak tanam, dan kamar mandi dalam.", "Please enter your full name (guest name).": "Isi nama lengkap tamu.", "Please select a check-in date.": "Pilih tanggal check-in.", "Check-in date cannot be in the past.": "Tanggal check-in tidak boleh sudah lewat.", "Please select a check-out date.": "Pilih tanggal check-out.", "Check-out date must be after check-in date.": "Check-out harus setelah check-in.", "Please select the number of guests.": "Pilih jumlah tamu.", "Opening WhatsApp with your reservation request...": "Membuka WhatsApp...", "2 Guests": "2 Tamu", "3 Guests": "3 Tamu", "4 Guests": "4 Tamu", "5 Guests": "5 Tamu", "6 Guests": "6 Tamu", "7+ Guests": "7+ Tamu"}, orig = new WeakMap(), btn = document.getElementById('langBtn');
+    let lang = 'en';
+    function walk(root) {
+      const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+      for (let n = root.nodeType === 3 ? root : w.nextNode(); n; n = w.nextNode()) {
+        if (!orig.has(n)) orig.set(n, n.nodeValue);
+        const o = orig.get(n), k = o.replace(/\s+/g, ' ').trim();
+        n.nodeValue = lang === 'id' && D[k] ? o.replace(o.trim(), () => D[k]) : o;
+      }
+    }
+    function set(l) {
+      lang = l; walk(document.body);
+      document.documentElement.lang = l;
+      btn.textContent = l === 'id' ? 'EN' : 'ID';
+      btn.setAttribute('aria-label', l === 'id' ? 'Switch to English' : 'Ganti ke Bahasa Indonesia');
+      document.getElementById('guestName').placeholder = l === 'id' ? 'Nama lengkap' : 'Full Name (Guest)';
+      try { localStorage.setItem('lang', l); } catch (e) {}
+    }
+    new MutationObserver(m => m.forEach(x => x.addedNodes.forEach(walk))).observe(document.body, { childList: true, subtree: true });
+    btn.addEventListener('click', () => set(lang === 'en' ? 'id' : 'en'));
+    let saved; try { saved = localStorage.getItem('lang'); } catch (e) {}
+    if (saved === 'id') set('id');
+  })();
+  </script>
+</body>
+</html>
